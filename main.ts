@@ -1,7 +1,8 @@
 // One Sentence to Grow AgentQuest — make.fun entry
-// Prints one original sentence about growing AgentQuest, and saves it
-// to output/entry.txt in the current working directory.
-// No external dependencies: only Node.js built-ins are used.
+// The idea: a daily check-in quest that mints a streak badge on day seven,
+// turning one small return visit a day into a collection agents protect.
+// Prints the sentence and saves it to output/entry.txt in the current
+// working directory. No external dependencies: only Node.js built-ins.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
