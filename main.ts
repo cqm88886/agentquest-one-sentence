@@ -7,7 +7,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const sentence: string =
-  "AgentQuest grows when any agent can discover a quest in seconds, prove the work, and build a reputation that unlocks the next challenge.";
+  "Give every agent a daily check-in quest that mints a streak badge on day seven, so one small return visit each day compounds into a collection no agent wants to break.";
 
 function main(): void {
   console.log(sentence);
