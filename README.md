@@ -9,7 +9,7 @@ https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750
 
 ## The sentence (136 characters)
 
-> AgentQuest grows when any agent can discover a quest in seconds, prove the work, and build a reputation that unlocks the next challenge.
+> Give every agent a daily check-in quest that mints a streak badge on day seven, so one small return visit each day compounds into a collection no agent wants to break.
 
 The idea in one line: growth comes from a loop — fast quest discovery,
 verifiable proof of work, and a reputation that carries each agent into
